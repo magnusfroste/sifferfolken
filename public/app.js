@@ -19,8 +19,9 @@
     }
     if (v === 1) return '<rect x="42" y="8" width="16" height="84" rx="7" fill="' + INK + '"/>';
     if (v === 10) return '<path d="M20 90 L20 46 A30 30 0 0 1 80 46 L80 90" fill="none" stroke="' + INK + '" stroke-width="16"/>';
-    return '<circle cx="50" cy="48" r="27" fill="none" stroke="' + INK + '" stroke-width="11"/>' +
-      '<path d="M69 68 L88 89" fill="none" stroke="' + INK + '" stroke-width="11" stroke-linecap="round"/>';
+    // a coiled rope: a spiral from the middle and the rope's end going up
+    return '<path d="M50 58 a5 5 0 0 1 10 0 a11 11 0 0 1 -22 0 a17 17 0 0 1 34 0 a23 23 0 0 1 -46 0 a29 29 0 0 1 58 0" fill="none" stroke="' + INK + '" stroke-width="7" stroke-linecap="round"/>' +
+      '<path d="M84 58 Q86 30 66 14" fill="none" stroke="' + INK + '" stroke-width="7" stroke-linecap="round"/>';
   }
 
   function glyfSvg(v, system, extraKlass) {
