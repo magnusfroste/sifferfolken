@@ -141,3 +141,6 @@ h1,h2,p{margin:0}
 /* Skolappar's Kotten home button sits in the top-left corner and replaces the app's own: keep its 80 × 80 px free */
 .hud #kotten-hud,.hud .kotten-hud,.hud #kotten,.hud #kotten-hud-plats{display:none}
 .hud{padding-left:calc(88px + env(safe-area-inset-left))}
+
+/* Years 7–9: no Kotten figure in the app */
+.kotten-plats,#kotten,#kotten-hud,.mal-kotten,#ov-bild:empty{display:none}
